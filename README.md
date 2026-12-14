@@ -1,6 +1,8 @@
 # 💫 About Me:
 Digital forensics and behavioral intelligence analyst specializing in cyber threat analysis, adversarial behavior<br>detection, and digital evidence reconstruction. Specializing in human behavioral intelligence within cyber and digital<br>environments, with a focus on identifying threats through artifact analysis, system activity review, and behavioral<br>pattern recognition.<br>Six years of applied focus in cyber threat intelligence and criminal behavior analysis, including structured evaluation<br>of social engineering techniques and early-stage attack indicators. Skilled in translating technical findings into clear,<br>structured investigative reports aligned with intelligence and law enforcement workflows.
 
+In simple words 'SoE'.
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ ismaeel-khan7) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ismaeeleagle360@gmail.com) 
